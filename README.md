@@ -14,3 +14,7 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+# Hi, I'm FaFoo! 
+- ⚖️ Law student in Kazakhstan
+- 🐍 Learning Python & LegalTech
+- 🎮 Genshin Impact & Visual Novels lover
